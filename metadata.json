@@ -1,0 +1,6 @@
+{
+  "name": "Alkán Detektív – A szénhidrogének rejtélye",
+  "description": "Interaktív szerves kémiai nyomozójáték 10. osztályos diákoknak az alkánok szerkezetéről, izomériájáról, fizikai és kémiai tulajdonságairól.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
